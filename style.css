@@ -13,3 +13,4 @@ input,select{width:100%;border:1px solid #8886}.go,.btn{background:var(--b);colo
 .tile.l img,.tile.l .ph{aspect-ratio:16/10;object-fit:contain}.tile span{display:block;padding:6px;overflow-wrap:anywhere}
 .ep{width:100%;text-align:start}.seen{opacity:.55}p{line-height:1.6;color:var(--mute)}
 dialog{width:100%;max-width:640px;max-height:88dvh;border:0;border-radius:18px 18px 0 0;margin:auto auto 0;background:var(--bg);color:var(--fg);padding:16px 16px calc(16px + env(safe-area-inset-bottom))}dialog::backdrop{background:#000a}video{width:100%;background:#000;border-radius:10px}
+.wide{width:100%;border-radius:10px}.people{display:flex;gap:8px;overflow-x:auto}.people button{flex:0 0 100px;padding:4px;font-size:12px}.people img,.people .ph{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;border-radius:8px;background:#8883}.people b,.people small{display:block}.ep img{width:120px;display:block;border-radius:8px}
